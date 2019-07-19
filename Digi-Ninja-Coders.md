@@ -1,4 +1,4 @@
-Welcome to the Websight-Protobuild wiki!
+Digi-Ninja Coders proudly presents the Websight-Protobuild wiki!
 Building a network of JBoss WildFly servers. Error report.
 While building the environment required to run the GitHub project Websight Protobuild  there are three recurring errors that seem to prevent the project from loading the first is this error: 
  
